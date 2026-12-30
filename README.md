@@ -1,16 +1,37 @@
 # MiniNotes
-A classic mini notes app with reminders.Still working on it
-# MiniNotes
 
-A classic mini notes app with reminders (in active development)[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
+A lightweight, offline Android app for notes and reminders.
 
-## What's New in v1.4
+MiniNotes keeps notes and tasks on your device, with no account or internet connection required.
 
-- **Files:** Add file button supporting any file type (video, archive, audio, image)[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span). Tap a file to open it in another app (such as VLC or ZArchiver)[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span). Supports up to 20 files per note, with counts shown in the notes list[span_6](start_span)[span_6](end_span).
-- **Voice Notes:** Hold the button and slide up to lock recording, tap stop to save, or tap `X` to cancel[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span). Tap a voice note to play it inside the app[span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span).
-- **Text Formatting:** Text color, highlighter, font, bold, underline, and text size (applies to selected text, or all text if nothing is selected)[span_11](start_span)[span_11](end_span)[span_12](start_span)[span_12](end_span).
+## Latest release: v1.5
+
+- Download [MiniNotes v1.5](https://github.com/Aizen1069/MiniNotes/releases/download/v1.5/MiniNotes.v1.5.apk)
+- Package: `com.mininotes.app`
+- Android package file: `MiniNotes.v1.5.apk`
+
+## Features
+
+- Create notes and to-do lists
+- Set reminders with a built-in or custom ringtone
+- Attach images, voice recordings, and files of any type
+- Open attachments in compatible Android apps
+- Record voice notes and play them inside MiniNotes
+- Format text with bold, underline, font, color, highlight, and text size
+- Sort notes by date or title and organize them into folders
+- Protect hidden notes with a PIN, text password, or 3 x 3 pattern
+- Change or reset the app password
+
+## Attachments
+
+MiniNotes supports up to 20 attachments per note. Attachments are stored with the note and do not open inside the app. Android opens each file in a compatible app, such as a video player or archive manager.
+
+## Privacy
+
+MiniNotes works offline and does not require an account. Resetting a password permanently deletes all hidden notes and cannot be undone.
 
 ## Release
 
-- **Version:** `v1.4` (`MiniNotes(v1.4)`)[span_13](start_span)[span_13](end_span)[span_14](start_span)[span_14](end_span)
-- **Asset:** `MiniNotes.v1.4.apk`[span_15](start_span)[span_15](end_span)
+- **Latest version:** `v1.5`
+- **Display name:** `MiniNotes(v1.5)`
+- **Download:** [MiniNotes.v1.5.apk](https://github.com/Aizen1069/MiniNotes/releases/tag/v1.5)
