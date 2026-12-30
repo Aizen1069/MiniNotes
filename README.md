@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/mininotes-icon.svg" alt="MiniNotes app icon" width="180">
+</div>
+
 # MiniNotes
 
 A lightweight, offline Android app for notes and reminders.
