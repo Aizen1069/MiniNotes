@@ -14,6 +14,7 @@ MiniNotes keeps notes and tasks on your device, with no account or internet conn
 - Package: `com.mininotes.app`
 - Android package file: `MiniNotes.v1.6.apk`
 - Release: `1.6` (build 7)
+- Security: [VirusTotal scan report](https://www.virustotal.com/gui/file/b03c9e8cb18f6a0f263a521ddb7fae2709aa5f91873144c2b25da0c368bf751d?nocache=1)
 
 ### What's new in v1.6
 
